@@ -1,0 +1,391 @@
+2025-10-24 12:28:46,515 - src.utils.config_manager - INFO - 配置文件不存在，使用默认配置: config.json
+2025-10-24 12:28:46,515 - src.utils.config_manager - ERROR - 加载配置文件失败: 'ConfigManager' object has no attribute 'default_config'
+2025-10-24 12:28:46,515 - root - CRITICAL - 程序启动失败: 'ConfigManager' object has no attribute 'default_config'
+Traceback (most recent call last):
+  File "E:\mianfangzhi\src\utils\config_manager.py", line 91, in load_config
+    return self.default_config
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'default_config'. Did you mean: 'export_config'?
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\mianfangzhi\main.py", line 286, in <module>
+    main()
+    ~~~~^^
+  File "E:\mianfangzhi\main.py", line 269, in main
+    window = MainWindow()
+  File "E:\mianfangzhi\main.py", line 35, in __init__
+    self.config_manager = ConfigManager()
+                          ~~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\utils\config_manager.py", line 11, in __init__
+    self.config = self.load_config()
+                  ~~~~~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\utils\config_manager.py", line 94, in load_config
+    return self.default_config
+           ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'default_config'. Did you mean: 'export_config'?
+2025-10-24 12:32:02,847 - src.utils.config_manager - INFO - 配置文件不存在，使用默认配置: config.json
+2025-10-24 12:32:03,028 - root - CRITICAL - 程序启动失败: EmployeeController cannot be converted to PyQt5.QtCore.QObject in this context
+Traceback (most recent call last):
+  File "E:\mianfangzhi\main.py", line 286, in <module>
+    main()
+    ~~~~^^
+  File "E:\mianfangzhi\main.py", line 269, in main
+    window = MainWindow()
+  File "E:\mianfangzhi\main.py", line 61, in __init__
+    self.main_controller = MainController(self)
+                           ~~~~~~~~~~~~~~^^^^^^
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 31, in __init__
+    self.connect_view_to_controllers()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 51, in connect_view_to_controllers
+    if hasattr(self.employee_controller, 'employee_data_changed'):
+       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: EmployeeController cannot be converted to PyQt5.QtCore.QObject in this context
+2025-10-24 12:33:53,395 - src.utils.config_manager - INFO - 配置文件不存在，使用默认配置: config.json
+2025-10-24 12:33:53,890 - root - ERROR - 初始化数据失败: 'ConfigManager' object has no attribute 'get'
+2025-10-24 12:45:36,153 - src.utils.config_manager - INFO - 配置文件不存在，使用默认配置: config.json
+2025-10-24 12:45:36,319 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 12:45:36,327 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 12:45:36,327 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 12:45:36,328 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 12:45:36,328 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 12:45:36,328 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 12:45:36,328 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 12:45:36,328 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 12:45:36,328 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 12:45:36,328 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 12:45:36,328 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 12:45:36,359 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 12:48:08,372 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\views\employee_view.py", line 77, in show_add_dialog
+    dialog = AddEditEmployeeDialog(self, title="新增员工")
+             ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\mianfangzhi\src\views\employee_view.py", line 156, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\views\employee_view.py", line 179, in init_ui
+    self.update_level2_depts()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\views\employee_view.py", line 259, in update_level2_depts
+    self.update_level3_positions()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\mianfangzhi\src\views\employee_view.py", line 264, in update_level3_positions
+    self.level3_position_combo.clear()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AddEditEmployeeDialog' object has no attribute 'level3_position_combo'
+
+2025-10-24 12:48:10,821 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:12,981 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:13,797 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:14,485 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:14,989 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:15,191 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:15,365 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:15,525 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:48:15,678 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 12:49:42,330 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 12:49:42,330 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 12:49:42,330 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 12:49:42,330 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 12:49:42,331 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 12:49:42,331 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 12:49:42,331 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 12:49:42,331 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 12:49:43,306 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 12:49:43,306 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 12:49:43,306 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 12:49:43,306 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 12:49:43,306 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 12:49:43,306 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 12:49:43,307 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 12:49:43,307 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 12:49:54,618 - src.controllers.salary_controller - INFO - 成功加载 0 条工资数据
+2025-10-24 12:50:22,058 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 12:50:22,059 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\main.py", line 241, in closeEvent
+    self.config_manager.save()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'save'
+
+2025-10-24 12:50:23,769 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "E:\mianfangzhi\src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 18:20:01,019 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:20:01,190 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:20:01,310 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:20:01,311 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:20:01,311 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:20:01,311 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:20:01,311 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:20:01,311 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:20:01,311 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:20:01,311 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:20:01,311 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:20:01,311 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:20:01,340 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:20:07,892 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:20:07,892 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:20:07,892 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:20:07,892 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 18:20:07,892 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:20:07,892 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:20:07,892 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:20:07,892 - src.controllers.employee_controller - INFO - 成功加载 0 条员工数据
+2025-10-24 18:20:41,826 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:20:41,827 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "main.py", line 241, in closeEvent
+    self.config_manager.save()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'save'
+
+2025-10-24 18:20:44,562 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 18:24:42,605 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:24:42,775 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:24:42,896 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:24:42,896 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:24:42,897 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:24:42,897 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:24:42,897 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:24:42,897 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:24:42,897 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:24:42,897 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:24:42,897 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:24:42,897 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:24:42,928 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:25:06,377 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:25:06,378 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "main.py", line 241, in closeEvent
+    self.config_manager.save()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'save'
+
+2025-10-24 18:25:12,258 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 18:29:40,587 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:29:40,756 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:29:40,887 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:29:40,887 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:29:40,887 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:29:40,887 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:29:40,887 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:29:40,887 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:29:40,887 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:29:40,887 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:29:40,887 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:29:40,887 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:29:40,917 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:29:48,530 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 1
+2025-10-24 18:29:48,532 - src.controllers.main_controller - INFO - 员工数据已更新，共 1 条记录
+2025-10-24 18:29:48,532 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:29:48,532 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:29:48,532 - src.controllers.employee_controller - INFO - 成功添加员工: 胡哦 (ID: 1)
+2025-10-24 18:29:49,834 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 2
+2025-10-24 18:29:49,835 - src.controllers.main_controller - INFO - 员工数据已更新，共 2 条记录
+2025-10-24 18:29:49,835 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:29:49,835 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:29:49,835 - src.controllers.employee_controller - INFO - 成功添加员工: 胡哦 (ID: 2)
+2025-10-24 18:30:03,888 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:30:03,888 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "main.py", line 241, in closeEvent
+    self.config_manager.save()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'save'
+
+2025-10-24 18:30:05,208 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 18:34:38,497 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:34:38,666 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:34:38,788 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:34:38,788 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:34:38,788 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:34:38,788 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:34:38,788 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:34:38,788 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:34:38,788 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:34:38,788 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:34:38,788 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:34:38,788 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:34:38,818 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:34:47,208 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 1
+2025-10-24 18:34:47,210 - src.controllers.main_controller - INFO - 员工数据已更新，共 1 条记录
+2025-10-24 18:34:47,210 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:34:47,210 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:34:47,210 - src.controllers.employee_controller - INFO - 成功添加员工: 哈哈 (ID: 1)
+2025-10-24 18:34:48,280 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 2
+2025-10-24 18:34:48,281 - src.controllers.main_controller - INFO - 员工数据已更新，共 2 条记录
+2025-10-24 18:34:48,281 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:34:48,281 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:34:48,282 - src.controllers.employee_controller - INFO - 成功添加员工: 哈哈 (ID: 2)
+2025-10-24 18:34:51,293 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:34:51,294 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "main.py", line 241, in closeEvent
+    self.config_manager.save()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigManager' object has no attribute 'save'
+
+2025-10-24 18:34:53,012 - src.controllers.main_controller - ERROR - 未捕获的异常: Traceback (most recent call last):
+  File "src\controllers\main_controller.py", line 127, in show_error_dialog
+    self.feedback_view.show_log_dialog(error_info)
+    ^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainController' object has no attribute 'feedback_view'
+
+2025-10-24 18:53:16,564 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:53:16,792 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:53:16,911 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:53:16,911 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:53:16,911 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:53:16,911 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:53:16,911 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:53:16,911 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:53:16,911 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:53:16,911 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:53:16,911 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:53:16,911 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:53:16,942 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:53:29,305 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 1
+2025-10-24 18:53:29,307 - src.controllers.main_controller - INFO - 员工数据已更新，共 1 条记录
+2025-10-24 18:53:29,307 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:53:29,308 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:53:29,308 - src.controllers.employee_controller - INFO - 成功添加员工: 王致和 (ID: 1)
+2025-10-24 18:53:34,952 - src.controllers.employee_controller - WARNING - 员工 王致和 已存在于 生产部-前纺车间-清花，不能重复添加
+2025-10-24 18:53:54,720 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 2
+2025-10-24 18:53:54,721 - src.controllers.main_controller - INFO - 员工数据已更新，共 2 条记录
+2025-10-24 18:53:54,722 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:53:54,722 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:53:54,722 - src.controllers.employee_controller - INFO - 成功添加员工: 韩曙平 (ID: 2)
+2025-10-24 18:54:02,312 - src.controllers.employee_controller - WARNING - 员工 韩曙平 已存在于 生产部-前纺车间-清花，不能重复添加
+2025-10-24 18:54:16,464 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:54:16,466 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:54:16,466 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:54:16,466 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:54:16,466 - src.controllers.employee_controller - INFO - 成功添加员工: 王志达 (ID: 3)
+2025-10-24 18:55:01,575 - src.controllers.employee_controller - WARNING - 员工 王志达 已存在于 生产部-前纺车间-清花，不能重复添加
+2025-10-24 18:55:18,872 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:18,873 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:18,873 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:18,873 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:18,873 - src.controllers.employee_controller - INFO - 成功更新员工: 王致和 (ID: 1)
+2025-10-24 18:55:20,864 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:20,865 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:20,865 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:20,865 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:20,865 - src.controllers.employee_controller - INFO - 成功更新员工: 王致和 (ID: 1)
+2025-10-24 18:55:30,599 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:30,601 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:30,601 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:30,601 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:30,601 - src.controllers.employee_controller - INFO - 成功将员工标记为离职: 王志达 (ID: 3)
+2025-10-24 18:55:31,671 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:31,672 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:31,672 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:31,673 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:31,673 - src.controllers.employee_controller - INFO - 成功将员工标记为离职: 王志达 (ID: 3)
+2025-10-24 18:55:42,030 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:42,030 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:42,030 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:42,030 - src.controllers.employee_controller - INFO - 成功加载 3 条员工数据
+2025-10-24 18:55:42,031 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:42,031 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:42,031 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:42,031 - src.controllers.employee_controller - INFO - 成功加载 3 条员工数据
+2025-10-24 18:55:42,934 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:42,934 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:42,934 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:42,934 - src.controllers.employee_controller - INFO - 成功加载 3 条员工数据
+2025-10-24 18:55:42,935 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:42,935 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:42,935 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:42,935 - src.controllers.employee_controller - INFO - 成功加载 3 条员工数据
+2025-10-24 18:55:51,423 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:51,424 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:51,424 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:51,424 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:51,424 - src.controllers.employee_controller - INFO - 成功将员工标记为离职: 韩曙平 (ID: 2)
+2025-10-24 18:55:52,847 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 3
+2025-10-24 18:55:52,848 - src.controllers.main_controller - INFO - 员工数据已更新，共 3 条记录
+2025-10-24 18:55:52,848 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:55:52,849 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:55:52,849 - src.controllers.employee_controller - INFO - 成功将员工标记为离职: 韩曙平 (ID: 2)
+2025-10-24 18:56:18,397 - src.controllers.salary_controller - INFO - 成功加载 0 条工资数据
+2025-10-24 18:58:06,404 - src.utils.config_manager - INFO - 配置文件加载成功: config.json
+2025-10-24 18:58:06,566 - src.controllers.main_controller - INFO - 数据同步初始化完成
+2025-10-24 18:58:06,686 - src.utils.excel_utils - INFO - 工作表数据已更新: 员工信息, 行数: 0
+2025-10-24 18:58:06,686 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资信息, 行数: 0
+2025-10-24 18:58:06,686 - src.utils.excel_utils - INFO - 工作表数据已更新: 工资签字表, 行数: 0
+2025-10-24 18:58:06,686 - src.controllers.main_controller - INFO - 员工数据已更新，共 0 条记录
+2025-10-24 18:58:06,686 - src.controllers.salary_controller - INFO - 员工数据已更新，工资控制器准备就绪
+2025-10-24 18:58:06,686 - src.controllers.signature_controller - INFO - 员工数据已更新，签字控制器准备就绪
+2025-10-24 18:58:06,686 - src.controllers.main_controller - INFO - 工资数据已更新，共 0 条记录
+2025-10-24 18:58:06,686 - src.controllers.signature_controller - INFO - 工资数据已更新，签字控制器准备就绪
+2025-10-24 18:58:06,686 - src.controllers.main_controller - INFO - 签字数据已更新，共 0 条记录
+2025-10-24 18:58:06,686 - src.controllers.main_controller - INFO - 默认数据初始化成功
+2025-10-24 18:58:06,710 - root - INFO - 棉纺织厂员工管理与工资核算系统启动成功
+2025-10-24 18:58:29,252 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:58:29,253 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:58:30,478 - root - INFO - 程序关闭
+2025-10-24 18:58:47,980 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:58:47,980 - src.utils.config_manager - INFO - 配置文件保存成功: config.json
+2025-10-24 18:58:49,093 - root - INFO - 程序关闭
